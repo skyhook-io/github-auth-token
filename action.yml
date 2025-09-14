@@ -1,6 +1,6 @@
-name: 'Skyhook GitHub Auth Token'
+name: 'GitHub Auth Token'
 description: 'Gets GitHub token from PAT or GitHub App for cross-repo access'
-author: 'Skyhook'
+author: 'KoalaOps'
 
 branding:
   icon: 'key'
@@ -52,7 +52,7 @@ runs:
     - name: Generate GitHub App token
       id: app_token
       if: steps.check.outputs.method == 'app'
-      uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510
+      uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547
       with:
         app-id: ${{ inputs.github_app_id }}
         private-key: ${{ inputs.github_app_private_key }}
