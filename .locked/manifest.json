@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "actions/create-github-app-token@v3": "actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510"
+  },
+  "npm": null,
+  "runner_tools": "Existing runner binaries and consumer build inputs are not snapshotted.",
+  "snapshot": "17756a557f62e86915c0",
+  "source": {
+    "ref": "v1",
+    "repository": "skyhook-io/github-auth-token",
+    "sha": "4d92bbcfb92d7c074c4876d6321f86cd3746a2aa"
+  },
+  "tools": {}
+}
