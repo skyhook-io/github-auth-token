@@ -54,7 +54,7 @@ runs:
       if: steps.check.outputs.method == 'app'
       uses: actions/create-github-app-token@v3
       with:
-        app-id: ${{ inputs.github_app_id }}
+        client-id: ${{ inputs.github_app_id }}
         private-key: ${{ inputs.github_app_private_key }}
         owner: ${{ github.repository_owner }}
         repositories: ${{ inputs.repository != github.repository && format('["{0}"]', inputs.repository) || '' }}
